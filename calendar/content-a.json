@@ -78,9 +78,9 @@
      "range": "sports",
      "photo": "shoulder",
      "title": "Rub it in, not on",
-     "about": "How-to Reel showing why massage matters as much as the herbs, so people use the product properly and get more from it.",
+     "about": "How-to Reel showing why warming the area and massaging matter as much as the herbs, how much to use, and how long to rub it in, so people use the product properly and get more from it.",
      "headline": "Why most people put their rub on wrong",
-     "subline": "Twenty seconds of massage does half the work",
+     "subline": "Warm the area, then massage it in for 30 seconds or until it is fully absorbed",
      "pill": "",
      "steps": [],
      "slides": [],
@@ -92,38 +92,57 @@
       },
       {
        "t": "0:03-0:07",
-       "shot": "Same hand now pressing in slow circles with the fingertips, skin moving under them",
-       "text": "Rub it in, not just on"
+       "shot": "Heat first: a wheat bag resting on the shoulder, or the shoulder under a hot shower (the shot that shows the area being warmed before the product goes on)",
+       "text": "Warm the area first"
       },
       {
        "t": "0:07-0:11",
+       "shot": "Sports Spray or Rub going onto the fingertips, small muscle group (shoulder, forearm, calf)",
+       "text": "Smaller muscle: about 2.5 g, half a teaspoon, or 3 to 4 sprays"
+      },
+      {
+       "t": "0:11-0:14",
+       "shot": "Same, larger area: product going onto the lower back",
+       "text": "Larger area like the back: 5 ml, about a teaspoon, or 6 to 8 sprays"
+      },
+      {
+       "t": "0:14-0:19",
+       "shot": "Hand now pressing in slow circles with the fingertips, skin moving under them",
+       "text": "Rub it in, not just on"
+      },
+      {
+       "t": "0:19-0:23",
        "shot": "Thumb working along the top of the shoulder toward the neck, firm and slow",
-       "text": "Massage warms the area and helps the herbs absorb"
+       "text": "Massage warms the area and helps the rub work in"
       },
       {
-       "t": "0:11-0:15",
+       "t": "0:23-0:27",
        "shot": "Wider shot, person rolling the shoulder back, relaxed face",
-       "text": "Give it a full 20 seconds"
+       "text": "30 seconds, or until it is fully absorbed"
       },
       {
-       "t": "0:15-0:18",
+       "t": "0:27-0:29",
        "shot": "Lid going back on a Sports Rub jar on a wooden bench",
        "text": "Wash your hands after"
       },
       {
-       "t": "0:18-0:20",
+       "t": "0:29-0:31",
        "shot": "End card: green ground, logo",
        "text": "Move Freely. Live Naturally."
       }
      ],
-     "duration": "20s",
+     "duration": "31s",
      "poll": [],
-     "caption": "The massage matters as much as what is in the jar.\n\nA dab of rub sitting on your skin does very little. Rub it in with slow, firm circles for a good 20 seconds. Massage warms the area, eases the tightness around the sore spot, and helps the herbs absorb.\n\nTry it like this:\nWarm the area first. A warm shower or a heat pack opens the pores and helps the rub absorb.\nA small amount on your fingertips.\nSlow circles, firm enough to move the skin.\nWork outward from the sore spot.\nWash your hands after, and keep it away from your eyes.\n\nUse it before exercise too: massaged into the muscles you are about to work, it is part of a good warm-up.\n\nIf a pain is sharp, getting worse, or came from a fall or a big knock, see your GP before you start rubbing.\n\nWe filmed this with the Sports Rub, and the same goes for every rub in the range. Save this one for later.",
+     "caption": "The massage matters as much as what is in the jar.\n\nA dab of rub sitting on your skin does very little. Rub it in with slow, firm circles for 30 seconds, or until it is fully absorbed. Massage warms the area, helps ease the tightness around the sore spot, and helps the rub work in.\n\nTry it like this:\nWarm the area first. A hot shower or a wheat bag opens the pores and helps the rub work in.\nUse enough. For a smaller muscle group, about 2.5 g (half a teaspoon), or 3 to 4 sprays of the Sports or Relief Spray. For a larger area like the back, 5 ml (about a teaspoon), or 6 to 8 sprays.\nSlow circles, firm enough to move the skin.\nWork outward from the sore spot.\nWash your hands after, and keep it away from your eyes.\n\nUse it before exercise too: massaged into the muscles you are about to work, it is part of a good warm-up.\n\nIf a pain is sharp, getting worse, or came from a fall or a big knock, see your GP before you start rubbing.\n\nWe filmed this with Sports products, and the same goes for every rub and spray in the range. Save this one for later.",
      "hashtags": "#XZoneNZ #Aotearoa #NativeHerbs #MassageTherapy #MuscleRecovery",
      "cta": "Save this",
-     "shoot": "Dan or Jess applying Sports Rub to a bare shoulder in natural window light, filmed close on the hands.",
+     "shoot": "Dan or Jess applying Sports Rub or Spray to a bare shoulder (and the lower back) in natural window light, filmed close on the hands. Add a heat shot first: a wheat bag on the shoulder or a hot shower.",
      "flags": [
-      "Confirm on-camera person (Jess or Dan) and that the shoulder belongs to someone happy to appear",
+      "Shoulder person confirmed 4 Dec as happy to appear on video",
+      "Heat shot (wheat bag or hot shower) is not in the photo library: film it, or use a licensed iStock still",
+      "Headline and subline: options sent 4 Dec, awaiting pick",
+      "Confirm the spray equivalents (3 to 4 sprays = 2.5 g, 6 to 8 sprays = 5 ml) against the label, and that a Relief Spray exists in the range",
+      "Series consistency: w4-sat says 20 seconds and w2-tue says 'until it has gone'; align both to 30 seconds or until absorbed. w2-tue says 1 to 5 ml, which should match the new small/large guidance",
       "Jess asked us to say it is used before exercise 'to prevent injury'. The caption says 'part of a good warm-up' instead, because injury-prevention is a therapeutic claim under the NZ therapeutic advertising rules. Change it if you are comfortable with the claim."
      ]
     },
